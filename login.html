@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entrar | ReservaFácil</title>
+</head>
+<body class="login-body">
+    <div class="login-wrapper">
+        <div class="login-card">
+            <div class="logo" style="padding-bottom:20px;">
+                <div class="logo-icon">R</div>
+                <div>
+                    <h2>ReservaFácil</h2>
+                    <span>Gestão Escolar</span>
+                </div>
+            </div>
+
+            <p id="login-message" class="field-hint"></p>
+
+            <form id="login-form" class="login-form">
+                <div class="form-group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" required autocomplete="username">
+                </div>
+                <div class="form-group">
+                    <label for="password">Senha</label>
+                    <input type="password" id="password" required autocomplete="current-password">
+                </div>
+                <button type="submit" class="reserve-button" id="login-btn" style="width:100%;">Entrar</button>
+            </form>
+
+            <button id="google-btn" class="view-button" style="width:100%;margin-top:12px;">Entrar com Google</button>
+
+            <button id="forgot-btn" class="link-btn" style="margin-top:16px;">Esqueci minha senha</button>
+        </div>
+    </div>
+    <script type="module" src="/src/login.js"></script>
+</body>
+</html>
